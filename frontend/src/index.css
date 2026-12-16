@@ -1,0 +1,12 @@
+/* Tailwind CSS 적용 */
+@import "tailwindcss";
+
+/* 전체 화면 기본 설정*/
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
