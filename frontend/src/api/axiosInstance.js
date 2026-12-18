@@ -7,7 +7,7 @@ const axiosInstance = axios.create({
     baseURL: '/api',
 
     // 요청 제한 시간 (10초)
-    timout: 10000,
+    timeout: 10000,
 
     // 세션 쿠키 전송 설정
     withCredentials: true,
